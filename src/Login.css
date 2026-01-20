@@ -1,0 +1,56 @@
+/* พื้นหลัง */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* กล่องฟอร์ม */
+.login-card {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* หัวข้อ */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* input */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #0072ff;
+}
+
+/* ปุ่ม */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #0072ff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-card button:hover {
+  background: #005fd1;
+}
